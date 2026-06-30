@@ -10,6 +10,8 @@ data/processed/*
 !data/raw/.gitkeep
 !data/processed/.gitkeep
 
-models/
-artifacts/
-checkpoints/
+models/*
+artifacts/*
+checkpoints/*
+
+CLAUDE.md
